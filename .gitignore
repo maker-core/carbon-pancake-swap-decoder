@@ -1,0 +1,6 @@
+.env
+.idea
+Cargo.lock
+target/
+.DS_Store
+
